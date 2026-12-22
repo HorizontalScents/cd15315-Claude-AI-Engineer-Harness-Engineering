@@ -1,0 +1,37 @@
+# E-Commerce Team Claude Code Configuration Structure
+
+## .claude/ Directory Hierarchy
+
+### Rules (Path-Scoped)
+1. .claude/rules/api.md        - API development rules
+2. .claude/rules/react.md      - React component rules
+3. .claude/rules/tests.md      - Testing rules
+
+### Commands
+1. .claude/commands/review.md  - /review command for code review
+
+### Skills
+1. .claude/skills/deploy-check/SKILL.md  - Deploy check skill with context: fork
+
+### Standards
+1. .claude/standards/api.md           - API standards guide
+2. .claude/standards/database.md      - Database standards guide
+3. .claude/standards/frontend.md      - Frontend standards guide
+4. .claude/standards/testing.md       - Testing standards guide
+
+## Configuration Features Verified
+
+✓ CLAUDE.md hierarchy with rules, commands, skills
+✓ Three path-scoped rules with glob frontmatter
+✓ /review command configured
+✓ /deploy-check skill with context: fork setting
+✓ Standards documentation
+✓ All files properly formatted for Claude Code
+
+## Purpose
+
+This configuration enables Claude Code to:
+- Apply domain-specific rules to different monorepo surfaces (API, React, Tests)
+- Provide custom commands for review workflows
+- Use isolated context (fork) for deployment checks
+- Maintain consistent standards across the team
